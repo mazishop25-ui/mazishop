@@ -3,290 +3,263 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101827">
-<title>Mazishop | Digital Commerce Infrastructure</title>
+<meta name="theme-color" content="#0b1424">
+<title>Mazishop | Investor & Company Overview</title>
 <meta name="description" content="Mazishop is building digital commerce infrastructure for India's neighborhood retail ecosystem.">
 <link rel="icon" href="Logo.jpeg" type="image/jpeg">
 <link rel="apple-touch-icon" href="Logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--ink:#101827;--navy:#101827;--navy2:#17243a;--blue:#4778f5;--cyan:#75d8df;--paper:#f7f8fa;--white:#fff;--muted:#687386;--line:#e6e9ef;--soft:#edf2fb;--radius:22px;--shadow:0 22px 70px rgba(16,24,39,.09)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;color:var(--ink);background:#fff;font-family:"DM Sans",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1180px,calc(100% - 48px));margin:auto}.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:100}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(230,233,239,.8)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-size:19px;font-weight:800;letter-spacing:.13em}.brand-mark{height:39px;width:39px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;letter-spacing:-.08em;background:linear-gradient(145deg,#4778f5,#72cdd6);box-shadow:0 7px 20px #4778f544}.nav-right{display:flex;align-items:center;gap:14px}.nav-cta{font-size:13px;font-weight:700;padding:11px 17px;border:1px solid var(--line);border-radius:999px;transition:.25s}.nav-cta:hover{border-color:var(--blue);color:var(--blue)}.menu-toggle{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:#fff;display:grid;place-content:center;gap:5px;cursor:pointer;transition:.25s}.menu-toggle:hover{background:var(--navy);border-color:var(--navy)}.menu-toggle span{width:17px;height:2px;background:var(--ink);display:block;transition:.25s}.menu-toggle:hover span{background:#fff}.menu-toggle.active span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle.active span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
-.drawer-backdrop{position:fixed;inset:0;background:rgba(9,16,29,.48);z-index:60;opacity:0;visibility:hidden;transition:.3s}.drawer{position:fixed;z-index:61;right:0;top:0;height:100dvh;width:min(440px,100%);padding:34px 38px;background:#101827;color:#fff;transform:translateX(102%);transition:transform .42s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}.menu-open .drawer-backdrop{opacity:1;visibility:visible}.menu-open .drawer{transform:translateX(0)}.drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:55px}.drawer .brand{font-size:16px}.drawer-close{border:1px solid #ffffff35;background:transparent;color:#fff;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer}.drawer-label,.eyebrow,.kicker{font-size:10px;letter-spacing:.19em;text-transform:uppercase;font-weight:700}.drawer-label{color:#8fa0bb;margin-bottom:15px}.drawer nav{display:grid}.drawer nav a{font:600 25px Manrope,sans-serif;padding:12px 0;border-bottom:1px solid #ffffff18;transition:.2s}.drawer nav a:hover{color:var(--cyan);padding-left:8px}.drawer-bottom{margin-top:auto;color:#a8b3c5;font-size:13px}.drawer-bottom a{color:#fff}
-.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:112px 0 104px;isolation:isolate}.hero:before{content:"";position:absolute;width:720px;height:720px;right:-180px;top:-360px;border-radius:50%;background:radial-gradient(circle,#4778f54a 0,transparent 68%);z-index:-1}.hero:after{content:"";position:absolute;width:550px;height:550px;left:-320px;bottom:-370px;border-radius:50%;background:radial-gradient(circle,#75d8df28 0,transparent 70%);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:65px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#b8c7e2}.eyebrow:before{content:"";width:25px;height:1px;background:var(--cyan)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(42px,6.2vw,76px);line-height:1.08;letter-spacing:-.055em;margin:24px 0}.hero h1 span{color:#8edce0}.hero-copy{max-width:660px;color:#bdc8d9;font-size:18px;line-height:1.8}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;border-radius:999px;font-size:13px;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 28px #4778f544}.btn-primary:hover{background:#3568eb;box-shadow:0 16px 32px #4778f566}.btn-outline{border:1px solid #ffffff45;color:#fff}.btn-outline:hover{background:#ffffff12}.arrow{font-size:17px;line-height:1}
-.hero-visual{min-height:400px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:330px;height:330px;border:1px solid #ffffff20;border-radius:50%}.orbit:before,.orbit:after{content:"";position:absolute;inset:32px;border:1px solid #ffffff18;border-radius:50%}.orbit:after{inset:72px}.core-card{position:relative;width:min(100%,340px);padding:28px;border-radius:26px;border:1px solid #ffffff28;background:linear-gradient(145deg,#ffffff1d,#ffffff08);backdrop-filter:blur(15px);box-shadow:0 30px 90px #0005}.core-top{display:flex;align-items:center;justify-content:space-between;color:#c5d1e3;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.core-symbol{width:68px;height:68px;border-radius:21px;background:linear-gradient(145deg,#4778f5,#75d8df);display:grid;place-items:center;font:800 32px Manrope,sans-serif;margin:28px 0 22px;box-shadow:0 12px 35px #4778f555}.core-card h3{font-size:23px;margin-bottom:8px}.core-card p{font-size:13px;color:#c0ccdc;margin:0}.core-line{height:1px;background:#ffffff24;margin:25px 0 18px}.core-foot{display:flex;justify-content:space-between;color:#aebbd0;font-size:11px}.float-chip{position:absolute;padding:12px 16px;border:1px solid #ffffff28;background:#18263c;color:#e6edf8;border-radius:14px;font-size:12px;box-shadow:0 12px 35px #0003}.chip-one{top:30px;right:0}.chip-two{bottom:38px;left:-8px}
-.section{padding:105px 0}.section-soft{background:var(--paper)}.section-dark{background:var(--navy);color:#fff}.section-head{max-width:780px;margin-bottom:45px}.kicker{color:var(--blue);margin-bottom:14px}.section-dark .kicker{color:var(--cyan)}h2{font-size:clamp(32px,4.4vw,52px);line-height:1.13;letter-spacing:-.045em;margin-bottom:18px}.lead{font-size:17px;line-height:1.85;color:var(--muted);max-width:850px}.section-dark .lead{color:#bdc8d9}.story-grid,.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{padding:32px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 10px 35px #10182708}.panel p:last-child{margin-bottom:0}.panel h3{font-size:20px}.panel p{color:var(--muted);font-size:14px}.fact-list{display:grid;gap:16px}.fact{display:flex;gap:13px;align-items:flex-start}.fact-dot{flex:0 0 8px;height:8px;border-radius:50%;background:var(--blue);margin-top:8px}.fact strong{display:block;font-size:14px}.fact span{display:block;color:var(--muted);font-size:13px}
-.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:38px}.milestone{padding:22px 18px;border-top:2px solid var(--blue);background:#fff;border-radius:0 0 16px 16px}.milestone small{font-size:10px;letter-spacing:.13em;color:var(--blue);font-weight:800}.milestone h3{font-size:16px;margin:12px 0 8px}.milestone p{font-size:12px;color:var(--muted);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}.cards.four{grid-template-columns:repeat(4,1fr)}.info-card{padding:27px;border:1px solid var(--line);border-radius:20px;background:#fff;transition:transform .3s,border-color .3s,box-shadow .3s}.info-card:hover{transform:translateY(-6px);border-color:#b9cafa;box-shadow:var(--shadow)}.icon-box{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--soft);color:var(--blue);font:800 14px Manrope,sans-serif;margin-bottom:22px}.info-card h3{font-size:17px;margin-bottom:9px}.info-card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
-.statement{padding:36px 40px;border-radius:24px;background:var(--navy);color:#fff;font:700 clamp(20px,2.5vw,29px)/1.45 Manrope,sans-serif;letter-spacing:-.025em;margin-top:22px}.statement span{color:var(--cyan)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:26px 22px;border:1px solid #ffffff20;border-radius:18px;background:#ffffff08}.step-num{font:700 12px Manrope;color:var(--cyan);letter-spacing:.12em}.step h3{font-size:18px;margin:15px 0 8px}.step p{font-size:13px;color:#b8c5d8;margin:0}
-.model-note{margin-top:25px;color:var(--muted);font-size:13px}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}.metric{padding:28px 20px;background:#fff;border:1px solid var(--line);border-radius:18px}.metric strong{display:block;font:800 clamp(29px,3vw,40px) Manrope,sans-serif;letter-spacing:-.05em;color:var(--navy)}.metric span{font-size:12px;color:var(--muted)}.fineprint{font-size:12px;color:#7c8798;margin-top:18px}
-.market-box{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center;padding:38px;border-radius:26px;background:linear-gradient(135deg,#edf3ff,#f2fbfb);border:1px solid #e1eaf8;margin-top:32px}.market-number{font:800 clamp(52px,7vw,82px)/1 Manrope,sans-serif;letter-spacing:-.07em;color:var(--blue)}.market-label{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin-top:12px}.market-box p{font-size:14px;color:#596579;margin:0}
-.market-sources{margin-top:15px!important}
-.market-sources a,.source-link{color:var(--blue);font-size:12px;font-weight:700;text-decoration:none}
-.market-sources a:hover,.source-link:hover{text-decoration:underline}
-.market-stats{margin-top:22px}
-.market-stat{font:800 34px/1 Manrope,sans-serif;letter-spacing:-.05em;color:var(--blue);margin-bottom:17px}
-.market-note{margin-top:22px}
-
-.projection{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center;padding:38px;border:1px solid #ffffff22;background:#ffffff08;border-radius:25px;margin-top:34px}.projection-number{font:800 clamp(42px,6vw,68px)/1 Manrope,sans-serif;color:#8edce0;letter-spacing:-.06em}.projection small{display:block;color:#aab8ce;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:15px}.projection p{color:#c0ccdc;font-size:14px;margin:0}.projection strong{color:#fff}
-.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.person{padding:25px;border:1px solid var(--line);border-radius:18px;background:#fff}.avatar{height:52px;width:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#4778f5,#75d8df);color:#fff;font:800 16px Manrope,sans-serif;margin-bottom:20px}.person h3{font-size:16px;margin-bottom:4px}.person .role{font-size:11px;color:var(--blue);font-weight:700}.person p{font-size:12px;color:var(--muted);margin:12px 0 0}
-.contact-band{padding:55px;border-radius:28px;background:linear-gradient(120deg,#17243a,#101827);color:#fff;position:relative;overflow:hidden}.contact-band:after{content:"";position:absolute;width:420px;height:420px;right:-130px;top:-230px;border-radius:50%;background:radial-gradient(circle,#4778f566,transparent 70%)}.contact-inner{position:relative;z-index:1;max-width:760px}.contact-band h2{font-size:clamp(32px,4vw,48px)}.contact-band p{color:#c2cddd;max-width:680px}.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.disclaimer{margin-top:32px;padding:18px 20px;border:1px solid #ffffff25;border-radius:14px;color:#b6c1d2;font-size:11px;line-height:1.8}.disclaimer strong{color:#fff}
-footer{background:#0b1220;color:#fff;padding:55px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap;padding-bottom:35px;border-bottom:1px solid #ffffff1b}.footer-brand p{max-width:380px;color:#aab6c8;font-size:13px;margin:16px 0 0}.footer-links{display:flex;gap:60px;flex-wrap:wrap}.footer-col strong{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8292ab;margin-bottom:14px}.footer-col a,.footer-col span{display:block;font-size:13px;color:#e0e6ef;margin:8px 0}.footer-col a:hover{color:var(--cyan)}.footer-bottom{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-top:20px;color:#8290a5;font-size:11px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:25px}.hero-visual{min-height:350px}.cards.four,.team-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:650px){.container{width:min(100% - 36px,1180px)}.nav{height:70px}.nav-cta{display:none}.hero{padding:78px 0 65px}.hero-grid{gap:8px}h1{font-size:43px}.hero-copy{font-size:15px}.hero-visual{min-height:330px}.core-card{width:290px}.orbit{width:290px;height:290px}.chip-one{right:-2px;top:12px}.chip-two{left:-4px;bottom:20px}.section{padding:76px 0}.story-grid,.two-col,.market-box,.projection{grid-template-columns:1fr}.cards,.cards.four,.team-grid,.timeline,.steps{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.market-box,.projection{padding:28px}.contact-band{padding:35px 24px}.footer-links{gap:35px}.drawer{padding:25px 26px}.drawer nav a{font-size:22px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+:root{--navy:#0b1424;--navy2:#111f34;--blue:#426ff4;--cyan:#7bd4dc;--ink:#182235;--muted:#718096;--line:#e8edf4;--paper:#f5f7fb;--white:#fff;--green:#18a77a;--shadow:0 18px 55px rgba(20,37,65,.08);--sidebar:264px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6fa;color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar);background:var(--navy);color:#fff;padding:27px 18px 20px;display:flex;flex-direction:column;z-index:30;border-right:1px solid #ffffff0c}
+.brand{display:flex;align-items:center;gap:12px;padding:2px 10px 30px}.brand-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,#4b78ff,#70cbd4);display:grid;place-items:center;font:800 22px Manrope;color:#fff;box-shadow:0 8px 24px #4778f544}.brand-name{font:800 17px Manrope;letter-spacing:.16em}.brand-sub{font-size:9px;color:#8797b0;letter-spacing:.16em;margin-top:2px}
+.side-caption{padding:0 12px;margin:13px 0 10px;color:#7788a3;font-size:9px;letter-spacing:.19em;font-weight:700;text-transform:uppercase}.nav-list{display:grid;gap:5px}.nav-item{display:flex;align-items:center;gap:13px;padding:12px 13px;border-radius:11px;color:#aebbd0;font-size:13px;font-weight:600;transition:.2s;cursor:pointer;border:1px solid transparent;background:transparent;text-align:left;width:100%}.nav-item:hover{background:#ffffff0b;color:#fff}.nav-item.active{background:linear-gradient(100deg,#426ff42c,#426ff40d);border-color:#6488ff30;color:#fff}.nav-icon{width:20px;text-align:center;color:#8295b4;font-size:15px}.nav-item.active .nav-icon{color:var(--cyan)}.side-bottom{margin-top:auto;padding:17px 12px 0;border-top:1px solid #ffffff16;color:#8090a9;font-size:11px;line-height:1.8}.side-bottom a{color:#c6d4e8}.side-status{display:flex;align-items:center;gap:8px;margin-bottom:7px;color:#c3d0e2}.status-dot{width:7px;height:7px;border-radius:50%;background:#45c99d;box-shadow:0 0 0 4px #45c99d20}
+.workspace{margin-left:var(--sidebar);min-height:100vh}.topbar{height:76px;background:#ffffffeb;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 42px;position:sticky;top:0;z-index:20}.crumb{font-size:12px;color:#8390a3}.crumb strong{color:#26344b;font-weight:700}.top-actions{display:flex;align-items:center;gap:13px}.top-label{font-size:11px;color:#8592a4}.top-mail{font-size:12px;font-weight:700;color:var(--blue);border:1px solid #dce5ff;border-radius:9px;padding:9px 13px}.mobile-menu{display:none;border:0;background:transparent;font-size:22px;color:var(--ink)}
+.content{max-width:1420px;margin:auto;padding:34px 42px 60px}.view{display:none;animation:enter .35s ease}.view.active{display:block}@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin:8px 0 28px}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--blue);margin-bottom:12px}.page-title{font:800 clamp(29px,3.1vw,43px)/1.12 Manrope;letter-spacing:-.045em;color:#142138;margin:0 0 10px}.page-desc{font-size:14px;line-height:1.75;color:var(--muted);max-width:760px;margin:0}.page-index{font:700 11px Manrope;color:#9aa6b7;letter-spacing:.13em;white-space:nowrap}
+.hero-panel{background:linear-gradient(118deg,#0b1424 0%,#142846 70%,#1b4561 100%);border-radius:22px;color:#fff;padding:45px 48px;position:relative;overflow:hidden;min-height:320px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:28px;box-shadow:0 22px 55px #0b14241b}.hero-panel:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff13;border-radius:50%;right:3%;top:-240px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.hero-copy{position:relative;z-index:1}.hero-kicker{font-size:10px;letter-spacing:.2em;color:#b9cbe3;font-weight:700}.hero-title{font:800 clamp(34px,4.3vw,58px)/1.08 Manrope;letter-spacing:-.055em;margin:20px 0 15px;max-width:720px}.hero-title span{color:#88dbe0}.hero-text{color:#c1cede;max-width:670px;font-size:14px;line-height:1.85;margin:0}.hero-buttons{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 17px;border-radius:9px;font-size:12px;font-weight:700;transition:.2s;cursor:pointer;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.btn-blue{background:var(--blue);color:#fff;box-shadow:0 9px 20px #426ff440}.btn-blue:hover{background:#315fe7}.btn-ghost{border-color:#ffffff42;color:#fff}.btn-ghost:hover{background:#ffffff12}.hero-graphic{position:relative;z-index:1;min-height:220px;display:grid;place-items:center}.network{width:215px;height:215px;border:1px solid #ffffff32;border-radius:50%;position:relative;display:grid;place-items:center}.network:before,.network:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%}.network:before{inset:25px}.network:after{inset:55px}.network-core{width:84px;height:84px;border-radius:25px;background:linear-gradient(145deg,#4778f5,#75d8df);display:grid;place-items:center;font:800 34px Manrope;box-shadow:0 15px 40px #0005;z-index:2}.node{position:absolute;width:46px;height:46px;border:1px solid #ffffff40;border-radius:15px;background:#ffffff16;backdrop-filter:blur(8px);display:grid;place-items:center;font-size:18px}.node.n1{top:0;left:85px}.node.n2{right:-3px;top:83px}.node.n3{bottom:0;left:83px}.node.n4{left:-4px;top:83px}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0 26px}.quick-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 19px;box-shadow:0 5px 18px #18223505}.quick-label{font-size:10px;color:#8a97a9;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.quick-value{font:800 25px Manrope;letter-spacing:-.04em;color:#15243b;margin:7px 0 2px}.quick-note{font-size:10px;color:#96a1b1}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 7px 25px #18223505}.panel h3{font:750 17px Manrope;margin:0 0 10px;color:#1b2a42}.panel p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}.panel-kicker{font-size:9px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}.section-label{font:800 17px Manrope;margin:28px 0 14px;color:#1a2940}
+.mini-timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.timeline-item{padding:17px;border-top:2px solid var(--blue);background:#fff;border-radius:0 0 12px 12px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.timeline-item small{color:var(--blue);font-size:9px;font-weight:800;letter-spacing:.13em}.timeline-item h4{font:750 13px Manrope;margin:9px 0 5px}.timeline-item p{font-size:11px;line-height:1.6;color:var(--muted);margin:0}
+.icon-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:21px;min-height:160px}.icon-num{width:34px;height:34px;border-radius:10px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font:800 11px Manrope;margin-bottom:17px}.icon-card h3{font:750 15px Manrope;margin:0 0 7px}.icon-card p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.flow-step{background:#111f34;color:#fff;border-radius:13px;padding:19px}.flow-step small{font-size:9px;color:var(--cyan);font-weight:800;letter-spacing:.14em}.flow-step h3{font:750 14px Manrope;margin:10px 0 5px}.flow-step p{font-size:11px;color:#b7c5d8;line-height:1.6;margin:0}
+.market-hero{background:linear-gradient(115deg,#101f36,#1c4260);color:#fff;border-radius:18px;padding:29px 31px;display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;align-items:center}.market-big{font:800 clamp(34px,4vw,52px) Manrope;letter-spacing:-.05em}.market-big-label{font-size:11px;color:#b8c9df;margin-top:4px}.market-copy{font-size:13px;line-height:1.8;color:#d0dced;margin:0}.chart-panel{margin-top:15px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 25px}.chart-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:15px}.chart-head h3{font:750 15px Manrope;margin:0}.chart-head span{font-size:10px;color:#8d9aab}.chart-wrap{width:100%;overflow:hidden}.chart-wrap svg{display:block;width:100%;height:auto;max-height:285px}.chart-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:10px;color:#77859a;margin-top:10px}.legend-dot{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:6px;background:#426ff4}.source-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.source-link{font-size:10px;font-weight:700;color:var(--blue);border:1px solid #dce5ff;padding:8px 11px;border-radius:8px}.source-link:hover{background:#f1f5ff}.data-note{font-size:10px;line-height:1.7;color:#8b97a8;margin-top:14px}
+.metric-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:21px}.metric-card strong{font:800 32px Manrope;letter-spacing:-.05em;color:#15243b;display:block}.metric-card span{font-size:11px;color:#748196;display:block;margin-top:5px}.metric-card small{font-size:9px;color:#a1abba;display:block;margin-top:8px}
+.projection{background:linear-gradient(110deg,#0c1728,#1c3857);border-radius:18px;padding:32px;color:#fff;display:grid;grid-template-columns:.75fr 1.25fr;gap:25px;align-items:center}.projection-label{font-size:10px;color:#b6c6dc;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.projection-value{font:800 clamp(42px,5vw,64px) Manrope;letter-spacing:-.06em;margin-top:9px;color:#8bdce0}.projection p{font-size:12px;line-height:1.8;color:#c4d0df;margin:0}.assumption-list{display:grid;gap:10px;margin-top:15px}.assumption{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:#657389}.assumption:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:6px;flex:0 0 7px}
+.team-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;min-height:205px}.avatar{width:49px;height:49px;border-radius:15px;background:linear-gradient(145deg,#e9efff,#e5f8f7);color:#315edb;display:grid;place-items:center;font:800 15px Manrope;margin-bottom:16px}.team-card h3{font:750 15px Manrope;margin:0 0 4px}.team-role{font-size:10px;color:var(--blue);font-weight:700}.team-card p{font-size:11px;color:var(--muted);line-height:1.6;margin:10px 0 15px}.linkedin{font-size:10px;font-weight:800;color:#2867b2;margin-top:auto;display:inline-flex;gap:6px;align-items:center}
+.contact-layout{display:grid;grid-template-columns:1fr .9fr;gap:16px}.contact-form{display:grid;gap:12px;margin-top:18px}.field{display:grid;gap:6px}.field label{font-size:10px;font-weight:700;color:#55647a}.field input,.field textarea,.field select{width:100%;border:1px solid #dfe5ee;background:#fbfcfe;border-radius:9px;padding:11px 12px;font-size:12px;color:#182235;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#7895f7;box-shadow:0 0 0 3px #426ff415}.field textarea{min-height:105px;resize:vertical}.form-note{font-size:10px;color:#909bad;line-height:1.65;margin:0}.contact-email{display:block;font:750 16px Manrope;color:var(--blue);margin:7px 0 15px}.contact-detail{padding:17px 0;border-bottom:1px solid var(--line)}.contact-detail:last-child{border:0}.contact-detail small{display:block;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#96a2b2;font-weight:800}.contact-detail strong{display:block;font-size:12px;color:#25334a;margin-top:5px}
+.disclaimer{margin-top:19px;padding:15px 17px;border-radius:10px;background:#f6f8fb;border:1px solid #e8edf4;font-size:10px;line-height:1.7;color:#7c899a}.disclaimer strong{color:#46556b}
+.footer{border-top:1px solid var(--line);margin-top:36px;padding:20px 0 0;display:flex;justify-content:space-between;gap:12px;color:#9aa5b4;font-size:10px}
+.mobile-overlay{display:none}
+@media(max-width:1050px){:root{--sidebar:230px}.content{padding:28px 25px 45px}.topbar{padding:0 25px}.quick-grid{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){:root{--sidebar:0px}.sidebar{width:270px;transform:translateX(-101%);transition:transform .28s}.sidebar.open{transform:translateX(0)}.mobile-overlay.show{display:block;position:fixed;inset:0;background:#07101dcc;z-index:25}.workspace{margin-left:0}.topbar{height:64px;padding:0 17px}.mobile-menu{display:block}.top-actions .top-label{display:none}.content{padding:22px 16px 38px}.page-head{align-items:flex-start}.page-index{display:none}.hero-panel{grid-template-columns:1fr;padding:29px 24px;min-height:0}.hero-graphic{min-height:180px}.network{width:175px;height:175px}.network-core{width:68px;height:68px}.market-hero,.projection,.contact-layout{grid-template-columns:1fr}.grid-2,.grid-3{grid-template-columns:1fr}.grid-4,.flow,.mini-timeline{grid-template-columns:repeat(2,1fr)}.footer{flex-direction:column}.chart-panel{padding:17px 13px}}
+@media(max-width:430px){.quick-grid{gap:9px}.quick-card{padding:14px}.quick-value{font-size:21px}.grid-4,.flow,.mini-timeline{grid-template-columns:1fr}.market-hero{padding:23px}.hero-title{font-size:35px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="progress" id="progress"></div>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#top" aria-label="Mazishop home"><span class="brand-mark">M</span><span>MAZISHOP</span></a>
-    <div class="nav-right">
-      <a class="nav-cta" href="#interest">Investor & Partner Enquiries <span class="arrow">↗</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    </div>
-  </div>
-</header>
-<div class="drawer-backdrop" id="backdrop"></div>
-<aside class="drawer" id="drawer" aria-hidden="true">
-  <div class="drawer-top"><a class="brand" href="#top"><span class="brand-mark">M</span><span>MAZISHOP</span></a><button class="drawer-close" id="closeMenu" aria-label="Close navigation">×</button></div>
-  <div class="drawer-label">Explore Mazishop</div>
-  <nav>
-    <a href="#overview">Company Overview <span class="arrow">↗</span></a>
-    <a href="#platform">Our Platform <span class="arrow">↗</span></a>
-    <a href="#model">Business Model <span class="arrow">↗</span></a>
-    <a href="#market">Market Opportunity <span class="arrow">↗</span></a>
-    <a href="#validation">Early Validation <span class="arrow">↗</span></a>
-    <a href="#team">Founding Team <span class="arrow">↗</span></a>
-    <a href="#interest">Investor Relations <span class="arrow">↗</span></a>
-    <a href="#contact">Contact Us <span class="arrow">↗</span></a>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#" data-view="overview"><span class="brand-mark">M</span><span><span class="brand-name">MAZISHOP</span><span class="brand-sub">COMPANY PROFILE</span></span></a>
+  <div class="side-caption">Company</div>
+  <nav class="nav-list" aria-label="Company sections">
+    <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span>Company Overview</button>
+    <button class="nav-item" data-view="platform"><span class="nav-icon">▦</span>Platform & Operations</button>
+    <button class="nav-item" data-view="model"><span class="nav-icon">⌁</span>Business Model</button>
   </nav>
-  <div class="drawer-bottom">Mazishop Pvt. Ltd. · Nagpur, Maharashtra<br><a href="mailto:team@mazishop.in">team@mazishop.in</a></div>
+  <div class="side-caption">Opportunity</div>
+  <nav class="nav-list" aria-label="Opportunity sections">
+    <button class="nav-item" data-view="market"><span class="nav-icon">▤</span>Market Opportunity</button>
+    <button class="nav-item" data-view="validation"><span class="nav-icon">◈</span>Early Validation</button>
+    <button class="nav-item" data-view="financials"><span class="nav-icon">₹</span>Financial Outlook</button>
+  </nav>
+  <div class="side-caption">People & Connect</div>
+  <nav class="nav-list" aria-label="People and contact sections">
+    <button class="nav-item" data-view="team"><span class="nav-icon">♙</span>Founding Team</button>
+    <button class="nav-item" data-view="contact"><span class="nav-icon">✉</span>Connect with Us</button>
+  </nav>
+  <div class="side-bottom"><div class="side-status"><span class="status-dot"></span>Company information</div>Mazishop Pvt. Ltd. · Nagpur, India<br><a href="mailto:team@mazishop.in">team@mazishop.in</a></div>
 </aside>
-
-<main id="top">
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <div class="eyebrow">MAZISHOP PVT. LTD. · NAGPUR, INDIA</div>
-      <h1>Building the digital layer for <span>neighborhood retail.</span></h1>
-      <p class="hero-copy">Mazishop connects existing local stores, their inventory and nearby customers through technology — creating a scalable, asset-light approach to digital commerce.</p>
-      <div class="actions"><a class="btn btn-primary" href="#platform">Explore the Platform <span class="arrow">↗</span></a><a class="btn btn-outline" href="#interest">Connect with Mazishop <span class="arrow">↗</span></a></div>
-    </div>
-    <div class="hero-visual reveal" aria-label="Mazishop connects local stores and customers">
-      <div class="orbit"></div>
-      <div class="float-chip chip-one">Local stores · Connected</div>
-      <div class="float-chip chip-two">One digital ecosystem</div>
-      <div class="core-card">
-        <div class="core-top"><span>Commerce infrastructure</span><span>01 / 04</span></div>
-        <div class="core-symbol">M</div>
-        <h3>MAZISHOP</h3>
-        <p>Technology that brings neighborhood retail into the digital economy.</p>
-        <div class="core-line"></div>
-        <div class="core-foot"><span>Retailer network</span><span>Digital commerce</span></div>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="workspace">
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:12px"><button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button><div class="crumb">MAZISHOP <span style="color:#c4ccd7">/</span> <strong id="crumbTitle">Company Overview</strong></div></div>
+    <div class="top-actions"><span class="top-label">Investor & strategic partner information</span><a class="top-mail" href="mailto:team@mazishop.in">Email Mazishop ↗</a></div>
+  </header>
+  <main class="content">
+    <section class="view active" id="view-overview">
+      <div class="hero-panel">
+        <div class="hero-copy"><div class="hero-kicker">MAZISHOP PVT. LTD. · NAGPUR, INDIA</div><h1 class="hero-title">Building the digital layer for <span>neighborhood retail.</span></h1><p class="hero-text">Mazishop connects existing local stores, their inventory and nearby customers through technology — creating a scalable, asset-light approach to digital commerce.</p><div class="hero-buttons"><button class="btn btn-blue" data-jump="platform">Explore the Platform ↗</button><button class="btn btn-ghost" data-jump="contact">Connect with Mazishop ↗</button></div></div>
+        <div class="hero-graphic"><div class="network"><div class="network-core">M</div><div class="node n1">⌂</div><div class="node n2">▣</div><div class="node n3">⌁</div><div class="node n4">◉</div></div></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="overview">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Company Overview</div><h2>Digital infrastructure for neighborhood commerce.</h2><p class="lead">Mazishop is building a technology layer that enables India's neighborhood retailers to participate in the digital economy. The platform connects local stores, their inventory and nearby customers — helping retailers become discoverable, accessible and digitally enabled without requiring dark stores or large physical infrastructure.</p></div>
-    <div class="story-grid">
-      <div class="panel reveal"><div class="kicker">Our Mission</div><h3>Empowering the stores that already serve our communities.</h3><p>We aim to make local retail easier to discover and access through connected technology, while keeping existing retailers at the centre of the commerce experience.</p></div>
-      <div class="panel reveal"><div class="kicker">Our Story</div><h3>From a local retail problem to a wider commerce vision.</h3><p>Mazishop began in April 2025 with an idea initiated by Yash Khadgi. The founding team came together around a shared vision: digitally empower existing neighborhood retailers instead of replacing them. Mazishop Pvt. Ltd. was incorporated on 12 December 2025.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-soft">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Our Journey</div><h2>Built with a long-term view.</h2><p class="lead">A step-by-step journey from identifying a retail gap to building and testing a connected platform.</p></div>
-    <div class="timeline">
-      <div class="milestone reveal"><small>APR 2025</small><h3>The Idea</h3><p>Yash identified the digital gap between neighborhood retailers and increasingly digital consumers.</p></div>
-      <div class="milestone reveal"><small>2025</small><h3>Product Development</h3><p>The founding team began building the technology and marketplace foundation.</p></div>
-      <div class="milestone reveal"><small>12 DEC 2025</small><h3>Incorporation</h3><p>Mazishop Pvt. Ltd. was formally incorporated.</p></div>
-      <div class="milestone reveal"><small>2026</small><h3>Platform Validation</h3><p>The platform was tested in the real market with local stores and customers.</p></div>
-      <div class="milestone reveal"><small>NEXT</small><h3>Scale</h3><p>Expand the retailer network, strengthen technology and build a wider ecosystem.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="platform">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Our Platform</div><h2>Digitizing existing stores — not replacing them.</h2><p class="lead">Mazishop is building a technology layer around neighborhood retail. Existing stores remain central to inventory and fulfilment, while connected apps coordinate the customer and operating experience.</p></div>
-    <div class="cards four">
-      <article class="info-card reveal"><div class="icon-box">01</div><h3>Customer App</h3><p>Discover nearby stores, browse products and view availability and prices.</p></article>
-      <article class="info-card reveal"><div class="icon-box">02</div><h3>Store App</h3><p>Manage product listings, inventory and customer orders through a digital storefront.</p></article>
-      <article class="info-card reveal"><div class="icon-box">03</div><h3>Delivery Platform</h3><p>Support local order fulfilment and delivery through delivery partners.</p></article>
-      <article class="info-card reveal"><div class="icon-box">04</div><h3>Admin Platform</h3><p>Manage the marketplace, connected stores and platform operations.</p></article>
-    </div>
-    <div class="statement reveal">We are not building another dark-store network. We are building the <span>digital commerce infrastructure</span> around the stores that already exist.</div>
-  </div>
-</section>
-
-<section class="section section-dark">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">How It Works</div><h2>A connected local commerce journey.</h2><p class="lead">A straightforward flow that brings nearby customers and existing retailers together.</p></div>
-    <div class="steps">
-      <div class="step reveal"><div class="step-num">01 / DISCOVER</div><h3>Discover</h3><p>Customers discover nearby stores and browse their products.</p></div>
-      <div class="step reveal"><div class="step-num">02 / COMPARE</div><h3>Compare</h3><p>Customers can view product availability and prices across local stores.</p></div>
-      <div class="step reveal"><div class="step-num">03 / ORDER</div><h3>Order</h3><p>Customers place orders through a simple digital experience.</p></div>
-      <div class="step reveal"><div class="step-num">04 / FULFIL</div><h3>Fulfil</h3><p>The local store prepares the order for customer delivery.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-soft" id="model">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Business Model</div><h2>Asset-light marketplace economics.</h2><p class="lead">Mazishop's model is designed around enabling existing retailers rather than owning inventory or building a large physical store network.</p></div>
-    <div class="cards">
-      <article class="info-card reveal"><div class="icon-box">₹</div><h3>Platform Fees</h3><p>A small platform fee on eligible customer orders.</p></article>
-      <article class="info-card reveal"><div class="icon-box">%</div><h3>Store Commission</h3><p>Approximately 5–10%, depending on category and business model.</p></article>
-      <article class="info-card reveal"><div class="icon-box">B2B</div><h3>Future Opportunities</h3><p>MaziMart and retailer-focused services can support future B2B expansion.</p></article>
-    </div>
-    <p class="model-note reveal">Mazishop does not depend on owning inventory or building a large dark-store infrastructure.</p>
-  </div>
-</section>
-
-<section class="section" id="validation">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Early Validation · 11-Day Pilot</div><h2>Learning from real-market activity.</h2><p class="lead">Mazishop has built and tested its platform in the real market, creating an initial foundation for the next phase of growth.</p></div>
-    <div class="metrics">
-      <div class="metric reveal"><strong>100+</strong><span>Stores connected</span></div>
-      <div class="metric reveal"><strong>106+</strong><span>Customers during pilot</span></div>
-      <div class="metric reveal"><strong>300+</strong><span>App installs</span></div>
-      <div class="metric reveal"><strong>4.3×</strong><span>Growth in store sales</span></div>
-    </div>
-    <p class="fineprint">Early validation metrics are presented for context and represent platform testing rather than scaled operations.</p>
-  </div>
-</section>
-
-<section class="section section-soft" id="market">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Market Opportunity</div><h2>A large, diverse neighborhood retail ecosystem.</h2><p class="lead">India's neighborhood retailers represent a significant part of everyday commerce. Mazishop's opportunity is to build the digital layer that connects this existing retail network with nearby customers.</p></div>
-    <div class="market-box reveal">
-      <div>
-        <div class="market-number">₹112T</div>
-        <div class="market-label">India retail market · FY2026 estimate</div>
+      <div class="quick-grid">
+        <div class="quick-card"><div class="quick-label">Retailer network</div><div class="quick-value">100+</div><div class="quick-note">Stores connected · reported company metric</div></div>
+        <div class="quick-card"><div class="quick-label">Pilot customers</div><div class="quick-value">106+</div><div class="quick-note">Unique customers during pilot</div></div>
+        <div class="quick-card"><div class="quick-label">App installs</div><div class="quick-value">300+</div><div class="quick-note">Reported early validation</div></div>
+        <div class="quick-card"><div class="quick-label">Financial outlook</div><div class="quick-value">₹243+ Cr</div><div class="quick-note">5-year revenue projection · not guaranteed</div></div>
       </div>
-      <div>
-        <p>India's total domestic retail market is estimated at ₹112 trillion in FY2026. The market is projected to reach ₹165–170 trillion by FY2030, according to the retail market analysis cited in a SEBI-filed draft prospectus.</p>
-        <p class="market-sources"><a href="https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778844606056_1254.pdf#page=149" target="_blank" rel="noopener noreferrer">View FY2026 market estimate and FY2030 forecast ↗</a></p>
+      <div class="page-head"><div><div class="eyebrow">Company Overview</div><h2 class="page-title">Digital infrastructure for neighborhood commerce.</h2><p class="page-desc">Mazishop is building a technology layer that enables India's neighborhood retailers to participate in the digital economy. The platform connects local stores, their inventory and nearby customers — helping retailers become discoverable and digitally enabled without requiring dark stores or large physical infrastructure.</p></div><div class="page-index">01 / 08</div></div>
+      <div class="grid-2">
+        <article class="panel"><div class="panel-kicker">Our Mission</div><h3>Empowering the stores that already serve our communities.</h3><p>We aim to make local retail easier to discover and access through connected technology, while keeping existing retailers at the centre of the commerce experience.</p></article>
+        <article class="panel"><div class="panel-kicker">Our Story</div><h3>From a local retail problem to a wider commerce vision.</h3><p>Mazishop began in April 2025 with an idea initiated by Yash Khadgi. The founding team came together around a shared vision: digitally empower existing neighborhood retailers instead of replacing them. Mazishop Pvt. Ltd. was incorporated on 12 December 2025.</p></article>
       </div>
-    </div>
-    <div class="cards three market-stats">
-      <article class="info-card reveal">
-        <div class="market-stat">78.8%</div>
-        <h3>Unorganised retail share</h3>
-        <p>Local kirana stores, mom-and-pop stores and independent retailers accounted for 78.8% of India's retail market in FY2025.</p>
-        <a class="source-link" href="https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765261442709.pdf#page=188" target="_blank" rel="noopener noreferrer">Source: 1Lattice analysis ↗</a>
-      </article>
-      <article class="info-card reveal">
-        <div class="market-stat">$1.12T</div>
-        <h3>Total retail market · FY2025</h3>
-        <p>The same market analysis valued India's total retail market at US$1,120.4 billion in FY2025.</p>
-        <a class="source-link" href="https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765261442709.pdf#page=188" target="_blank" rel="noopener noreferrer">Source: 1Lattice analysis ↗</a>
-      </article>
-      <article class="info-card reveal">
-        <div class="market-stat">$1.84T</div>
-        <h3>Projected retail market · FY2030</h3>
-        <p>The FY2025 market analysis projects India's retail market to reach US$1,837.7 billion by FY2030.</p>
-        <a class="source-link" href="https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765261442709.pdf#page=188" target="_blank" rel="noopener noreferrer">Source: 1Lattice analysis ↗</a>
-      </article>
-    </div>
-    <p class="fineprint market-note">Market figures refer to India's overall retail market, not Mazishop's obtainable market or revenue. FY2026 is an estimate; FY2030 is a projection. The 78.8% unorganised-retail share is for FY2025. These are third-party industry estimates and are presented separately from Mazishop's own financial projections.</p>
-    <div class="cards four">
-      <article class="info-card reveal"><div class="icon-box">01</div><h3>Asset-Light</h3><p>Leverage existing retail stores instead of relying on a large dark-store network.</p></article>
-      <article class="info-card reveal"><div class="icon-box">02</div><h3>Retailer Network</h3><p>Each connected store can expand the selection available to nearby customers.</p></article>
-      <article class="info-card reveal"><div class="icon-box">03</div><h3>Technology Layer</h3><p>A common platform can support multiple stores, categories and cities.</p></article>
-      <article class="info-card reveal"><div class="icon-box">04</div><h3>Future Expansion</h3><p>AI inventory capabilities and MaziMart can open additional commerce opportunities.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-dark">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Financial Outlook</div><h2>Planning for long-term scale.</h2><p class="lead">The current business plan considers retailer onboarding, order volumes, city expansion, technology capabilities and future B2B opportunities as potential growth drivers.</p></div>
-    <div class="projection reveal">
-      <div><small>5-Year Revenue Projection</small><div class="projection-number">₹243+ Cr</div></div>
-      <div><p><strong>Forward-looking projection.</strong> This figure is based on current business assumptions and is not a guarantee of future results. Actual performance may differ materially as the business develops.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="team">
-  <div class="container">
-    <div class="section-head reveal"><div class="kicker">Founding Team</div><h2>Four founders. One shared direction.</h2><p class="lead">A founding team bringing together business, technology, operations and marketing.</p></div>
-    <div class="team-grid">
-      <article class="person reveal"><div class="avatar">YK</div><h3>Yash Khadgi</h3><div class="role">Founder & CEO</div><p>Vision, strategy, fundraising and business development.</p></article>
-      <article class="person reveal"><div class="avatar">RP</div><h3>Rameshwar Parmar</h3><div class="role">Founder & CTO</div><p>Technology, product and platform development.</p></article>
-      <article class="person reveal"><div class="avatar">MD</div><h3>Mohit Dakhode</h3><div class="role">Founder & COO</div><p>Operations, execution and business processes.</p></article>
-      <article class="person reveal"><div class="avatar">AF</div><h3>Aryan Fulzele</h3><div class="role">Founder & CMO</div><p>Marketing, customer acquisition and brand development.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-soft" id="interest">
-  <div class="container">
-    <div class="contact-band reveal">
-      <div class="contact-inner">
-        <div class="kicker">Investor Relations & Partnerships</div>
-        <h2>Explore an opportunity with Mazishop.</h2>
-        <p>Mazishop is preparing for its next phase of growth and is open to conversations with investors and strategic business partners who believe in the future of digitally enabled neighborhood commerce.</p>
-        <div class="contact-actions"><a class="btn btn-primary" href="https://forms.gle/PtGikHdxeTV2tYaK8" target="_blank" rel="noopener noreferrer">Investment Interest <span class="arrow">↗</span></a><a class="btn btn-outline" href="https://forms.gle/oLz1T7x34qquira1A" target="_blank" rel="noopener noreferrer">Business Partnership <span class="arrow">↗</span></a></div>
-        <div class="disclaimer"><strong>Important Disclaimer</strong><br>This page is provided for informational purposes only and does not constitute an offer, invitation or solicitation to subscribe to or purchase any securities of Mazishop Pvt. Ltd. Submission of an enquiry does not constitute an investment agreement or commitment. Any potential investment opportunity will be subject to eligibility, due diligence, valuation, definitive agreements, applicable corporate and regulatory requirements, and applicable laws. An enquiry is only an expression of interest and does not guarantee or create any right to investment, allocation or securities.</div>
+      <h3 class="section-label">Company journey</h3>
+      <div class="mini-timeline">
+        <div class="timeline-item"><small>APR 2025</small><h4>The Idea</h4><p>Yash identified the digital gap between neighborhood retailers and digital consumers.</p></div>
+        <div class="timeline-item"><small>2025</small><h4>Product Development</h4><p>The founding team began building the technology and marketplace foundation.</p></div>
+        <div class="timeline-item"><small>12 DEC 2025</small><h4>Incorporation</h4><p>Mazishop Pvt. Ltd. was formally incorporated.</p></div>
+        <div class="timeline-item"><small>2026</small><h4>Platform Validation</h4><p>The platform was tested with local stores and customers.</p></div>
       </div>
-    </div>
-  </div>
-</section>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd. All rights reserved.</span><span>Nagpur, Maharashtra, India</span></div>
+    </section>
 
-<section class="section" id="contact">
-  <div class="container">
-    <div class="two-col">
-      <div class="section-head reveal"><div class="kicker">Contact Us</div><h2>Let’s build stronger local commerce.</h2><p class="lead">For general enquiries, business discussions and collaboration opportunities, connect with the Mazishop team.</p></div>
-      <div class="panel reveal"><div class="fact-list">
-        <div class="fact"><span class="fact-dot"></span><div><strong>Company</strong><span>Mazishop Pvt. Ltd.</span></div></div>
-        <div class="fact"><span class="fact-dot"></span><div><strong>Email</strong><span><a href="mailto:team@mazishop.in">team@mazishop.in</a></span></div></div>
-        <div class="fact"><span class="fact-dot"></span><div><strong>Location</strong><span>Nagpur, Maharashtra, India</span></div></div>
-        <div class="fact"><span class="fact-dot"></span><div><strong>Website</strong><span><a href="https://mazishop.in">mazishop.in</a></span></div></div>
-      </div></div>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark">M</span><span>MAZISHOP</span></a><p>Building the digital commerce infrastructure for India's neighborhood retail ecosystem.</p></div>
-      <div class="footer-links">
-        <div class="footer-col"><strong>Company</strong><a href="#overview">Overview</a><a href="#platform">Our Platform</a><a href="#team">Founding Team</a></div>
-        <div class="footer-col"><strong>Connect</strong><a href="#interest">Investor Relations</a><a href="#interest">Partnerships</a><a href="#contact">Contact Us</a></div>
-        <div class="footer-col"><strong>Online</strong><a href="mailto:team@mazishop.in">Email</a><a href="https://mazishop.in">Website</a></div>
+    <section class="view" id="view-platform">
+      <div class="page-head"><div><div class="eyebrow">Platform & Operations</div><h2 class="page-title">One connected ecosystem. Four operating layers.</h2><p class="page-desc">Mazishop is designed around existing neighborhood stores. Retailers remain central to inventory and fulfilment, while connected apps coordinate the customer and operating experience.</p></div><div class="page-index">02 / 08</div></div>
+      <div class="grid-4">
+        <article class="icon-card"><div class="icon-num">01</div><h3>Customer App</h3><p>Discover nearby stores, browse products and view availability and prices.</p></article>
+        <article class="icon-card"><div class="icon-num">02</div><h3>Store App</h3><p>Manage product listings, inventory and customer orders through a digital storefront.</p></article>
+        <article class="icon-card"><div class="icon-num">03</div><h3>Delivery Platform</h3><p>Support local order fulfilment and delivery through delivery partners.</p></article>
+        <article class="icon-card"><div class="icon-num">04</div><h3>Admin Platform</h3><p>Manage the marketplace, connected stores and platform operations.</p></article>
       </div>
-    </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Mazishop Pvt. Ltd. All rights reserved.</span><span>Nagpur, Maharashtra, India</span></div>
-  </div>
-</footer>
+      <div class="panel" style="margin-top:16px;background:#101f36;color:#fff;border:0;padding:25px"><div class="panel-kicker" style="color:#7bd4dc">Our approach</div><h3 style="color:#fff;font-size:21px;max-width:750px">We are not building another dark-store network. We are building the digital commerce infrastructure around the stores that already exist.</h3></div>
+      <h3 class="section-label">How the platform works</h3>
+      <div class="flow">
+        <div class="flow-step"><small>01 / DISCOVER</small><h3>Discover</h3><p>Customers discover nearby stores and browse their products.</p></div>
+        <div class="flow-step"><small>02 / COMPARE</small><h3>Compare</h3><p>Customers can view product availability and prices across local stores.</p></div>
+        <div class="flow-step"><small>03 / ORDER</small><h3>Order</h3><p>Customers place orders through a digital experience.</p></div>
+        <div class="flow-step"><small>04 / FULFIL</small><h3>Fulfil</h3><p>The local store prepares the order for customer delivery.</p></div>
+      </div>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Platform overview</span></div>
+    </section>
 
+    <section class="view" id="view-model">
+      <div class="page-head"><div><div class="eyebrow">Business Model</div><h2 class="page-title">Asset-light marketplace economics.</h2><p class="page-desc">Mazishop's model is designed around enabling existing retailers rather than owning inventory or building a large physical store network.</p></div><div class="page-index">03 / 08</div></div>
+      <div class="grid-3">
+        <article class="panel"><div class="panel-kicker">01 · Platform Fees</div><h3>Customer platform fee</h3><p>A small platform fee on eligible customer orders, with the fee structure varying by order category.</p></article>
+        <article class="panel"><div class="panel-kicker">02 · Seller Commission</div><h3>Store commission</h3><p>Approximately 5–10%, depending on category and business model.</p></article>
+        <article class="panel"><div class="panel-kicker">03 · Future Opportunities</div><h3>MaziMart / B2B</h3><p>Retailer-focused supply and services can support future B2B expansion opportunities.</p></article>
+      </div>
+      <div class="panel" style="margin-top:16px"><div class="panel-kicker">Operating principle</div><h3>Scale through a connected retailer network.</h3><p>Existing retailers maintain their own inventory and participate as local fulfilment partners. Mazishop's role is to provide the digital marketplace and supporting technology rather than owning a warehouse-led inventory model.</p></div>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Business model overview</span></div>
+    </section>
+
+    <section class="view" id="view-market">
+      <div class="page-head"><div><div class="eyebrow">Market Opportunity</div><h2 class="page-title">A large, diverse neighborhood retail ecosystem.</h2><p class="page-desc">India's neighborhood retailers represent a significant part of everyday commerce. Mazishop's opportunity is to build the digital layer that connects this existing retail network with nearby customers.</p></div><div class="page-index">04 / 08</div></div>
+      <div class="market-hero">
+        <div><div class="market-big">₹112 trillion</div><div class="market-big-label">India total retail market · FY2026 estimate</div></div>
+        <p class="market-copy">India's total domestic retail market is estimated at ₹112 trillion in FY2026 and is projected to reach ₹165–170 trillion by FY2030, according to the industry analysis cited in a SEBI-filed draft prospectus. This is the overall retail market, not Mazishop's own addressable market.</p>
+      </div>
+      <div class="grid-3" style="margin-top:15px">
+        <div class="metric-card"><strong>78.8%</strong><span>Unorganised retail share · FY2025</span><small>Local kirana, mom-and-pop and independent retailers</small></div>
+        <div class="metric-card"><strong>$1.12T</strong><span>Total retail market · FY2025</span><small>US$1,120.4 billion, industry estimate</small></div>
+        <div class="metric-card"><strong>$1.84T</strong><span>Projected retail market · FY2030</span><small>US$1,837.7 billion, industry projection</small></div>
+      </div>
+      <div class="chart-panel">
+        <div class="chart-head"><h3>India retail market growth</h3><span>USD · Trillion · FY2025 to FY2030</span></div>
+        <div class="chart-wrap">
+          <svg viewBox="0 0 760 270" role="img" aria-label="Bar chart showing India's retail market at 1.12 trillion US dollars in FY2025 and projected 1.84 trillion US dollars in FY2030">
+            <defs><linearGradient id="barBlue" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6489ff"/><stop offset="1" stop-color="#426ff4"/></linearGradient></defs>
+            <g stroke="#e9edf4" stroke-width="1"><line x1="70" y1="210" x2="710" y2="210"/><line x1="70" y1="165" x2="710" y2="165"/><line x1="70" y1="120" x2="710" y2="120"/><line x1="70" y1="75" x2="710" y2="75"/><line x1="70" y1="30" x2="710" y2="30"/></g>
+            <g fill="#93a0b2" font-size="11" font-family="DM Sans"><text x="42" y="214">0</text><text x="35" y="169">0.5</text><text x="35" y="124">1.0</text><text x="35" y="79">1.5</text><text x="35" y="34">2.0</text></g>
+            <rect x="190" y="109" width="130" height="101" rx="9" fill="url(#barBlue)"/><rect x="470" y="44" width="130" height="166" rx="9" fill="url(#barBlue)"/>
+            <g fill="#1b2b43" font-size="16" font-weight="700" font-family="Manrope" text-anchor="middle"><text x="255" y="96">$1.12T</text><text x="535" y="31">$1.84T</text></g>
+            <g fill="#66758b" font-size="12" font-family="DM Sans" text-anchor="middle"><text x="255" y="235">FY2025</text><text x="535" y="235">FY2030</text></g>
+          </svg>
+        </div>
+        <div class="chart-legend"><span><i class="legend-dot"></i>India total retail market</span><span>FY2030 value is a projection, not an actual result.</span></div>
+        <div class="source-row"><a class="source-link" href="https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765261442709.pdf#page=188" target="_blank" rel="noopener noreferrer">Open 1Lattice market analysis · FY2025 ↗</a><a class="source-link" href="https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778844606056_1254.pdf#page=149" target="_blank" rel="noopener noreferrer">Open FY2026 estimate & FY2030 forecast ↗</a></div>
+      </div>
+      <p class="data-note">Market figures refer to India's overall retail market, not Mazishop's obtainable market, GMV or revenue. FY2026 is an estimate; FY2030 is a projection. The 78.8% unorganised-retail share is for FY2025. Figures are third-party industry estimates and are presented separately from Mazishop's own financial projections. Source reports are linked above for investor review.</p>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Third-party market estimates</span></div>
+    </section>
+
+    <section class="view" id="view-validation">
+      <div class="page-head"><div><div class="eyebrow">Early Validation · 11-Day Pilot</div><h2 class="page-title">Learning from real-market activity.</h2><p class="page-desc">Mazishop has built and tested its platform in the real market, creating an initial foundation for the next phase of growth.</p></div><div class="page-index">05 / 08</div></div>
+      <div class="grid-4">
+        <div class="metric-card"><strong>100+</strong><span>Stores connected</span><small>Across Nagpur · separate from pilot sample</small></div>
+        <div class="metric-card"><strong>106+</strong><span>Unique customers</span><small>During the 11-day pilot</small></div>
+        <div class="metric-card"><strong>300+</strong><span>App installs</span><small>Reported during early validation</small></div>
+        <div class="metric-card"><strong>4.3×</strong><span>Store sales growth</span><small>Reported growth from initial sales level</small></div>
+      </div>
+      <div class="grid-2" style="margin-top:15px">
+        <div class="panel"><div class="panel-kicker">Pilot activity</div><h3>11-day pilot · Zone A, Nagpur</h3><p>Reported pilot activity across Waje Cosmetics and Jai Bajrangi Kirana Store included 106+ unique customers, 120+ completed transactions and ₹43,761 GMV.</p></div>
+        <div class="panel"><div class="panel-kicker">Retailer network milestone</div><h3>100+ stores connected</h3><p>The company has reported connecting 100+ stores across Nagpur, against an initial 500-store milestone. This is a separate network milestone and not a pilot-only figure.</p></div>
+      </div>
+      <p class="data-note">These are company-reported early validation figures, not audited financial statements or a representation of current recurring revenue. Pilot results are not a guarantee of future performance.</p>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Early validation metrics</span></div>
+    </section>
+
+    <section class="view" id="view-financials">
+      <div class="page-head"><div><div class="eyebrow">Financial Outlook</div><h2 class="page-title">Planning for long-term scale.</h2><p class="page-desc">Mazishop's financial outlook is based on its internal business plan and forward-looking assumptions. It is separate from the third-party India retail market estimates.</p></div><div class="page-index">06 / 08</div></div>
+      <div class="projection">
+        <div><div class="projection-label">5-Year Revenue Projection</div><div class="projection-value">₹243+ Cr</div></div>
+        <p><strong style="color:#fff">Company projection — not a market-size figure.</strong><br>This figure is based on Mazishop's current business assumptions and is not a guarantee of future results. Actual performance may differ materially as the business develops.</p>
+      </div>
+      <h3 class="section-label">Potential growth drivers in the business plan</h3>
+      <div class="grid-2">
+        <div class="panel"><h3>Retailer network expansion</h3><p>Growing the number of connected neighborhood stores and strengthening retailer coverage.</p></div>
+        <div class="panel"><h3>Order volume and customer adoption</h3><p>Increasing platform usage as more local customers discover and transact with nearby stores.</p></div>
+        <div class="panel"><h3>City expansion</h3><p>Replicating the store-centric operating model across additional cities over time.</p></div>
+        <div class="panel"><h3>Future B2B opportunities</h3><p>Exploring retailer-focused supply and services through the future MaziMart direction.</p></div>
+      </div>
+      <p class="data-note">The ₹243+ Cr figure is a forward-looking internal projection. It should be reviewed alongside the detailed financial model, assumptions and unit economics during investor due diligence.</p>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Internal financial projection</span></div>
+    </section>
+
+    <section class="view" id="view-team">
+      <div class="page-head"><div><div class="eyebrow">Founding Team</div><h2 class="page-title">Four founders. One shared direction.</h2><p class="page-desc">A founding team bringing together business, technology, operations and marketing.</p></div><div class="page-index">07 / 08</div></div>
+      <div class="grid-4">
+        <article class="team-card"><div class="avatar">YK</div><h3>Yash Khadgi</h3><div class="team-role">Founder & CEO</div><p>Vision, strategy, fundraising and business development.</p><a class="linkedin" href="https://in.linkedin.com/in/yash-khadgi-5599b9331" target="_blank" rel="noopener noreferrer">View LinkedIn profile ↗</a></article>
+        <article class="team-card"><div class="avatar">RP</div><h3>Rameshwar Parmar</h3><div class="team-role">Founder & CTO</div><p>Technology, product and platform development.</p><a class="linkedin" href="https://in.linkedin.com/in/rameshwar-parmar-1759463a7" target="_blank" rel="noopener noreferrer">View LinkedIn profile ↗</a></article>
+        <article class="team-card"><div class="avatar">MD</div><h3>Mohit Dakhode</h3><div class="team-role">Founder & COO</div><p>Operations, execution and business processes.</p><a class="linkedin" href="https://in.linkedin.com/in/mohit-dakhode-7290773a8" target="_blank" rel="noopener noreferrer">View LinkedIn profile ↗</a></article>
+        <article class="team-card"><div class="avatar">AF</div><h3>Aryan Fulzele</h3><div class="team-role">Founder & CMO</div><p>Marketing, customer acquisition and brand development.</p><a class="linkedin" href="https://www.linkedin.com/search/results/people/?keywords=Aryan%20Dhanraj%20Fulzele" target="_blank" rel="noopener noreferrer">Find on LinkedIn ↗</a></article>
+      </div>
+      <p class="data-note">The Aryan link opens a LinkedIn people search because a matching individual profile could not be confidently verified. Replace it with his direct profile URL once confirmed.</p>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd.</span><span>Founding team</span></div>
+    </section>
+
+    <section class="view" id="view-contact">
+      <div class="page-head"><div><div class="eyebrow">Connect with Mazishop</div><h2 class="page-title">Start a conversation with our team.</h2><p class="page-desc">For investor discussions, strategic partnerships, business enquiries or general questions, send a message or contact us directly.</p></div><div class="page-index">08 / 08</div></div>
+      <div class="contact-layout">
+        <div class="panel">
+          <div class="panel-kicker">Send an enquiry</div><h3>Write to Mazishop</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="field"><label for="senderName">Your name</label><input id="senderName" name="name" required placeholder="Enter your name"></div>
+            <div class="field"><label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" required placeholder="name@example.com"></div>
+            <div class="field"><label for="enquiryType">Enquiry type</label><select id="enquiryType" name="type"><option>Investor enquiry</option><option>Business partnership</option><option>Retailer / business enquiry</option><option>General enquiry</option></select></div>
+            <div class="field"><label for="message">Your message</label><textarea id="message" name="message" required placeholder="Write your message here..."></textarea></div>
+            <button class="btn btn-blue" type="submit">Prepare email to Mazishop ↗</button>
+            <p class="form-note">Submitting opens your default email app with your message addressed to mazishop25@gmail.com. Your message is not sent automatically by this website.</p>
+          </form>
+        </div>
+        <div class="panel">
+          <div class="panel-kicker">Direct contact</div><h3>Reach the right inbox.</h3>
+          <div class="contact-detail"><small>General & company enquiries</small><a class="contact-email" href="mailto:team@mazishop.in">team@mazishop.in ↗</a><strong>For direct email conversations with the Mazishop team.</strong></div>
+          <div class="contact-detail"><small>Website enquiry form destination</small><a class="contact-email" href="mailto:mazishop25@gmail.com">mazishop25@gmail.com ↗</a><strong>Messages prepared through the form are addressed here.</strong></div>
+          <div class="contact-detail"><small>Company</small><strong>Mazishop Pvt. Ltd.</strong></div>
+          <div class="contact-detail"><small>Location</small><strong>Nagpur, Maharashtra, India</strong></div>
+          <div class="contact-detail"><small>Website</small><strong><a href="https://mazishop.in" target="_blank" rel="noopener noreferrer" style="color:#426ff4">mazishop.in ↗</a></strong></div>
+        </div>
+      </div>
+      <div class="disclaimer"><strong>Important Disclaimer</strong><br>This page is provided for informational purposes only and does not constitute an offer, invitation or solicitation to subscribe to or purchase any securities of Mazishop Pvt. Ltd. Submission of an enquiry does not constitute an investment agreement or commitment. Any potential investment opportunity will be subject to eligibility, due diligence, valuation, definitive agreements, applicable corporate and regulatory requirements, and applicable laws. An enquiry is only an expression of interest and does not guarantee or create any right to investment, allocation or securities.</div>
+      <div class="footer"><span>© <span class="year"></span> Mazishop Pvt. Ltd. All rights reserved.</span><span>Nagpur, Maharashtra, India</span></div>
+    </section>
+  </main>
+</div>
+</div>
 <script>
-const body=document.body, toggle=document.getElementById('menuToggle'), backdrop=document.getElementById('backdrop'), closeBtn=document.getElementById('closeMenu'), drawer=document.getElementById('drawer');
-function setMenu(open){body.classList.toggle('menu-open',open);toggle.classList.toggle('active',open);toggle.setAttribute('aria-expanded',String(open));drawer.setAttribute('aria-hidden',String(!open));}
-toggle.addEventListener('click',()=>setMenu(!body.classList.contains('menu-open')));
-backdrop.addEventListener('click',()=>setMenu(false));closeBtn.addEventListener('click',()=>setMenu(false));
-drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
-const progress=document.getElementById('progress');
-window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'},{passive:true});
-document.getElementById('year').textContent=new Date().getFullYear();
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const views=[...document.querySelectorAll('.view')];
+const navItems=[...document.querySelectorAll('.nav-item')];
+const crumb=document.getElementById('crumbTitle');
+const titles={overview:'Company Overview',platform:'Platform & Operations',model:'Business Model',market:'Market Opportunity',validation:'Early Validation',financials:'Financial Outlook',team:'Founding Team',contact:'Connect with Us'};
+function showView(name){
+  views.forEach(v=>v.classList.toggle('active',v.id==='view-'+name));
+  navItems.forEach(b=>b.classList.toggle('active',b.dataset.view===name));
+  crumb.textContent=titles[name]||'Company Overview';
+  document.title=(titles[name]||'Mazishop')+' | Mazishop';
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('mobileOverlay').classList.remove('show');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+navItems.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.jump)));
+document.querySelectorAll('.brand[data-view]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();showView('overview')}));
+document.getElementById('mobileMenu').addEventListener('click',()=>{document.getElementById('sidebar').classList.add('open');document.getElementById('mobileOverlay').classList.add('show')});
+document.getElementById('mobileOverlay').addEventListener('click',()=>{document.getElementById('sidebar').classList.remove('open');document.getElementById('mobileOverlay').classList.remove('show')});
+document.querySelectorAll('.year').forEach(el=>el.textContent=new Date().getFullYear());
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('senderName').value.trim();
+  const email=document.getElementById('senderEmail').value.trim();
+  const type=document.getElementById('enquiryType').value;
+  const message=document.getElementById('message').value.trim();
+  const subject=encodeURIComponent('Mazishop Website Enquiry - '+type);
+  const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nEnquiry type: '+type+'\n\nMessage:\n'+message);
+  window.location.href='mailto:mazishop25@gmail.com?subject='+subject+'&body='+body;
+});
 </script>
 </body>
 </html>

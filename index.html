@@ -30,6 +30,32 @@ footer{background:#061126;color:#9aaec7;padding:23px 0;font-size:10px}.footer-ro
 @media(max-width:900px){.navlinks{gap:15px}.hero-grid{grid-template-columns:1fr 1fr;gap:25px}.actors{grid-template-columns:1fr .55fr 1fr}.actors .connector:nth-of-type(2),.actors .connector:nth-of-type(4){display:none}.actors .actor:last-child{grid-column:3}.actors .actor:nth-last-child(2){display:none}.device{max-width:210px}.story-grid,.market-grid{grid-template-columns:1fr;gap:42px}.story-lead{position:static}.team-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.container{width:calc(100% - 34px)}.topbar{height:68px}.navlinks{display:none;position:absolute;left:0;right:0;top:68px;background:#081a34;padding:22px 25px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-toggle{display:block}.nav-cta{display:none}.hero{padding:68px 0 55px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:49px}.hero-visual{height:340px;transform:scale(.92);margin:-5px 0}.halo{width:310px;height:310px}.proof-inner{padding:22px 0;align-items:flex-start;flex-direction:column;gap:8px}.proof-tag{margin-top:5px}section{padding:76px 0}.section-head{display:block}.section-head .section-copy{margin-top:13px}.wf-top{padding:19px}.wf-scene{padding:20px 15px;min-height:590px}.actors{grid-template-columns:1fr 1fr;gap:20px 12px}.actors .connector{display:none!important}.actors .actor:last-child{grid-column:auto}.actors .actor:nth-last-child(2){display:block}.device{min-height:220px;max-width:175px}.actor:nth-child(3){grid-column:1}.actor:nth-child(5){grid-column:2}.wf-bottom{padding:18px;align-items:flex-start;flex-direction:column}.wf-controls{width:100%;justify-content:flex-end}.wf-caption p{max-width:none}.build-grid{grid-template-columns:1fr}.team-grid{grid-template-columns:1fr 1fr}.chart-panel{padding:16px}.footer-row{align-items:flex-start;flex-direction:column}.market-big{font-size:58px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.001ms!important}.reveal{opacity:1;transform:none}}
+
+.intro-video-section{position:relative;overflow:hidden;background:#08172e;color:#fff;padding:76px 0 82px;border-bottom:1px solid #ffffff12}
+.intro-video-section:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-180px;top:-280px;background:radial-gradient(circle,#174d78aa,transparent 68%);pointer-events:none}
+.intro-grid{position:relative;display:grid;grid-template-columns:1fr .72fr;gap:70px;align-items:center}
+.intro-copy h2{font:800 clamp(36px,4.6vw,58px)/1.04 Manrope,sans-serif;letter-spacing:-.065em;margin:22px 0;color:#fff;max-width:620px}
+.intro-copy h2 em{font-style:normal;color:#9de7df}
+.intro-copy>p{max-width:530px;color:#c0ccdc;font-size:15px;line-height:1.8}
+.intro-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:28px;color:#dce8f5;font-size:12px;font-weight:700}
+.intro-dot{width:8px;height:8px;border-radius:50%;background:#9de7df;box-shadow:0 0 0 5px #9de7df1b}
+.intro-sep{color:#71849d}
+.intro-copy .intro-note{font-size:12px;color:#9fb0c5;margin-top:15px}
+.intro-player-wrap{width:min(100%,360px);justify-self:center}
+.intro-player{position:relative;overflow:hidden;border-radius:24px;background:#020812;aspect-ratio:478/850;box-shadow:0 30px 90px #0008;border:1px solid #ffffff25}
+.intro-player video{display:block;width:100%;height:100%;object-fit:contain;background:#020812}
+.burned-caption-mask{position:absolute;left:0;right:0;bottom:0;height:24%;pointer-events:none;background:linear-gradient(180deg,transparent 0%,rgba(3,12,25,.22) 17%,rgba(3,12,25,.96) 46%,rgba(3,12,25,.98) 100%)}
+.english-caption{position:absolute;z-index:3;left:7%;right:7%;bottom:5.2%;padding:10px 13px;border-radius:10px;background:rgba(3,12,25,.82);color:#fff;text-align:center;font-size:clamp(12px,1.2vw,15px);line-height:1.35;font-weight:700;text-shadow:0 1px 2px #000;pointer-events:none}
+.english-caption[hidden]{display:none}
+.intro-player-tools{display:flex;align-items:center;justify-content:space-between;margin-top:13px}
+.caption-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff45;border-radius:999px;background:#ffffff0c;color:#fff;padding:10px 15px;font-size:12px;font-weight:800;cursor:pointer}
+.caption-toggle span{color:#9de7df}
+.caption-toggle[aria-pressed="true"]{background:#9de7df;color:#07152b;border-color:#9de7df}
+.caption-toggle[aria-pressed="true"] span{color:#07152b}
+.caption-hint{font-size:11px;color:#9fb0c5}
+@media(max-width:850px){.intro-grid{grid-template-columns:1fr;gap:34px}.intro-copy{text-align:center}.intro-copy h2,.intro-copy>p{margin-left:auto;margin-right:auto}.intro-meta{justify-content:center}.intro-player-wrap{width:min(78vw,340px)}.intro-video-section{padding:58px 0 64px}}
+@media(prefers-reduced-motion:reduce){.intro-video-section *{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -39,6 +65,33 @@ footer{background:#061126;color:#9aaec7;padding:23px 0;font-size:10px}.footer-ro
 <a class="nav-cta" href="#connect">Connect with us ↗</a><button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
 </div></header>
 <main>
+
+<section class="intro-video-section" id="intro">
+  <div class="container intro-grid">
+    <div class="intro-copy">
+      <div class="kicker">A message from Mazishop</div>
+      <h2>Bringing local shops into the <em>digital future.</em></h2>
+      <p>Meet the people and neighbourhood stores at the heart of Mazishop. Watch our short introduction in Hindi, with optional English captions.</p>
+      <div class="intro-meta"><span class="intro-dot"></span> Original Hindi audio <span class="intro-sep">•</span> English captions available</div>
+      <p class="intro-note">Select <strong>English CC</strong> on the video to follow the introduction in English.</p>
+    </div>
+    <div class="intro-player-wrap">
+      <div class="intro-player">
+        <video id="mazishopIntroVideo" controls playsinline preload="metadata" poster="assets/mazishop-intro-poster.jpg" aria-label="Mazishop company introduction video in Hindi">
+          <source src="assets/mazishop-intro.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+        <div class="burned-caption-mask" aria-hidden="true"></div>
+        <div class="english-caption" id="englishCaption" aria-live="polite" hidden></div>
+      </div>
+      <div class="intro-player-tools">
+        <button type="button" class="caption-toggle" id="captionToggle" aria-pressed="false">CC <span>English</span></button>
+        <span class="caption-hint" id="captionHint">Captions off</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="hero" id="home"><div class="container hero-grid">
 <div><div class="kicker">Digital commerce infrastructure</div><h1>Local retail.<br><em>Connected digitally.</em></h1>
 <p class="hero-copy">Mazishop is building a connected neighborhood retail network—bringing local stores, customers and delivery partners together through one digital commerce ecosystem.</p>
@@ -131,5 +184,34 @@ $("navToggle").addEventListener("click",()=>$("navlinks").classList.toggle("open
 document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>$("navlinks").classList.remove("open")));
 const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");obs.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+
+const introVideo=document.getElementById("mazishopIntroVideo");
+const captionToggle=document.getElementById("captionToggle");
+const englishCaption=document.getElementById("englishCaption");
+const captionHint=document.getElementById("captionHint");
+const englishCues=[
+  {start:0.7,end:3.3,text:"Every street has a story."},
+  {start:3.5,end:5.7,text:"Every shopkeeper has a dream."},
+  {start:5.8,end:8.9,text:"But in the digital world, that dream often gets left behind."},
+  {start:9.8,end:13.5,text:"A platform that helps shopkeepers turn their dreams into reality."},
+  {start:14.3,end:16.8,text:"One that brings local shops online and boosts their sales."},
+  {start:16.9,end:19.2,text:"If you want to be part of our journey..."},
+  {start:19.2,end:22.1,text:"Download the Mazishop app now and support local shopkeepers."}
+];
+let englishCC=false;
+captionToggle.addEventListener("click",()=>{
+  englishCC=!englishCC;
+  captionToggle.setAttribute("aria-pressed",String(englishCC));
+  captionHint.textContent=englishCC?"English captions on":"Captions off";
+  if(!englishCC){englishCaption.hidden=true;englishCaption.textContent=""}
+});
+introVideo.addEventListener("timeupdate",()=>{
+  if(!englishCC)return;
+  const cue=englishCues.find(c=>introVideo.currentTime>=c.start&&introVideo.currentTime<c.end);
+  englishCaption.textContent=cue?cue.text:"";
+  englishCaption.hidden=!cue;
+});
+introVideo.addEventListener("ended",()=>{englishCaption.hidden=true});
+
 </script>
 </body></html>

@@ -55,7 +55,35 @@ footer{background:#061126;color:#9aaec7;padding:23px 0;font-size:10px}.footer-ro
 .caption-hint{font-size:11px;color:#9fb0c5}
 @media(max-width:850px){.intro-grid{grid-template-columns:1fr;gap:34px}.intro-copy{text-align:center}.intro-copy h2,.intro-copy>p{margin-left:auto;margin-right:auto}.intro-meta{justify-content:center}.intro-player-wrap{width:min(78vw,340px)}.intro-video-section{padding:58px 0 64px}}
 @media(prefers-reduced-motion:reduce){.intro-video-section *{scroll-behavior:auto}}
+.intro-player {
+  position: relative;
+}
 
+.intro-play-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+  height: 76px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 50%;
+  background: rgba(20,35,60,.85);
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+}
+
+.intro-play-overlay span {
+  margin-left: 5px;
+}
+
+.intro-player.is-playing .intro-play-overlay {
+  display: none;
+}
 </style>
 </head>
 <body>
@@ -81,6 +109,10 @@ footer{background:#061126;color:#9aaec7;padding:23px 0;font-size:10px}.footer-ro
           <source src="https://mazishop25-ui.github.io/mazishop/WhatsApp%20Video%202026-12-07%20at%209.05.26%20AM.mp4" type="video/mp4">
           Your browser does not support HTML video.
         </video>
+        <button class="intro-play-overlay" id="introPlayButton"
+        type="button" aria-label="Play introduction video">
+  <span>▶</span>
+</button>
         <div class="burned-caption-mask" aria-hidden="true"></div>
         <div class="english-caption" id="englishCaption" aria-live="polite" hidden></div>
       </div>
